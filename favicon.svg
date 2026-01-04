@@ -1,0 +1,33 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#1a1a1a" rx="80"/>
+  
+  <!-- Shopping cart icon -->
+  <g transform="translate(256, 256)">
+    <!-- Cart body -->
+    <path d="M -80 -60 L -60 40 L 60 40 L 80 -60 Z" 
+          fill="none" 
+          stroke="url(#gradient)" 
+          stroke-width="24" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+    
+    <!-- Cart wheels -->
+    <circle cx="-30" cy="80" r="20" fill="url(#gradient)"/>
+    <circle cx="30" cy="80" r="20" fill="url(#gradient)"/>
+    
+    <!-- Handle -->
+    <path d="M -80 -60 L -100 -100" 
+          stroke="url(#gradient)" 
+          stroke-width="24" 
+          stroke-linecap="round"/>
+  </g>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ccff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
